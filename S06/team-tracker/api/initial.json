@@ -1,0 +1,18 @@
+{
+  "users": [
+    { "id": "u1", "name": "Софья Орлова", "email": "sofia@example.com" },
+    { "id": "u2", "name": "Денис Миронов", "email": "denis@example.com" },
+    { "id": "u3", "name": "Кирилл Соколов", "email": "kirill@example.com" },
+    { "id": "u4", "name": "Елена Белова", "email": "elena@example.com" }
+  ],
+  "tasks": [
+    { "id": "t1", "userId": "u1", "title": "Сверстать список участников", "status": "todo" },
+    { "id": "t2", "userId": "u1", "title": "Проверить фильтрацию по статусу", "status": "doing" },
+    { "id": "t3", "userId": "u2", "title": "Составить план демонстрации", "status": "done" },
+    { "id": "t4", "userId": "u2", "title": "Проверить сохранение задач", "status": "todo" },
+    { "id": "t5", "userId": "u3", "title": "Добавить ссылки на профили", "status": "todo" },
+    { "id": "t6", "userId": "u3", "title": "Подготовить начальные данные", "status": "done" },
+    { "id": "t7", "userId": "u4", "title": "Проверить избранных участников", "status": "doing" },
+    { "id": "t8", "userId": "u4", "title": "Добавить сообщение об ошибке сети", "status": "todo" }
+  ]
+}
